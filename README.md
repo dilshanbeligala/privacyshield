@@ -4,6 +4,8 @@
 
 ![PrivacyShield editor showing a fictional account profile and six redacted regions](docs/privacyshield-editor.jpg)
 
+[Privacy policy](PRIVACY.md) · [Support / issues](https://github.com/dilshanbeligala/privacyshield/issues)
+
 ## Install for free (manual)
 1. Obtain the extension ZIP from [GitHub Actions](https://github.com/dilshanbeligala/privacyshield/actions) (latest successful workflow, **extension** artifact; extract the outer artifact and then the extension ZIP), or build it as described below. A direct ZIP may also be provided separately.
 2. Extract it to a permanent folder. The folder must contain `manifest.json`.

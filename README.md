@@ -2,9 +2,10 @@
 
 **Review private information before you share.** A local-first Chromium Manifest V3 extension for screenshot and image redaction. Built for Chrome and Edge using React, Vite, Tesseract.js, a packaged Tiny Face Detector model and Canvas. No server, tracking, external APIs, accounts or paid services.
 
+![PrivacyShield editor showing a fictional account profile and six redacted regions](docs/privacyshield-editor.jpg)
 
 ## Install for free (manual)
-1. Obtain the extension ZIP from GitHub Actions (latest successful workflow, **extension** artifact; extract the outer artifact and then the extension ZIP), or build it as described below. A direct ZIP may also be provided separately.
+1. Obtain the extension ZIP from [GitHub Actions](https://github.com/dilshanbeligala/privacyshield/actions) (latest successful workflow, **extension** artifact; extract the outer artifact and then the extension ZIP), or build it as described below. A direct ZIP may also be provided separately.
 2. Extract it to a permanent folder. The folder must contain `manifest.json`.
 3. Chrome: open `chrome://extensions`; Edge: open `edge://extensions`. Turn on Developer mode and select **Load unpacked**, then the extracted folder. Pin PrivacyShield from the Extensions menu.
 4. Click the icon → **Capture visible tab** or **Open editor / import image**. Use Alt+Shift+P for capture if assigned (see browser extension keyboard shortcuts). No Chrome Web Store or Edge Add-ons listing is claimed.

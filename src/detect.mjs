@@ -13,7 +13,7 @@ export function detectText(text){
  };
  push('email',/\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b/gi);
  push('token',/\b(?:sk-[A-Za-z0-9_-]{16,}|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[A-Z0-9]{16}|AIza[A-Za-z0-9_-]{30,}|eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+)\b/g);
- push('token',/\b(?:api[_ -]?key|access[_ -]?token|secret|password|passwd)\s*[:=]\s*["']?([^\s"',;]{6,})/gi,()=>true,1);
+ push('token',/\b(?:ap[i1|][_ -]?key|access[_ -]?token|secret|password|passwd)\s*[:=]\s*["']?([^\s"',;]{6,})/gi,()=>true,1);
  push('card',/(?<!\d)(?:\d[ -]?){12,18}\d(?!\d)/g,luhn);
  push('nic',/\b(?:\d{9}[VX]|\d{12})\b/gi,validNic);
  push('nic',/\b(?:NIC|national identity(?: card)?)\s*(?:no\.?|number)?\s*[:#-]?\s*(\d{9}[VX]|\d{12})\b/gi,()=>true,1);

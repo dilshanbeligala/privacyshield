@@ -13,3 +13,5 @@ test('cross-word card OCR region',()=>{const words=['Card:','4111','1111','1111'
 test('bounding boxes clipped to image',()=>{assert.deepEqual(rectFromPoints({x:-2,y:60},{x:90,y:-4},50,50),{x:0,y:0,w:50,h:50});assert.deepEqual(clampRect({x:0,y:0,w:4,h:4},10,10,5),{x:0,y:0,w:9,h:9})});
 test('coverage flags disabled and pixelated regions',()=>assert.equal(uncovered([{enabled:true,mode:'solid'},{enabled:false,mode:'solid'},{enabled:true,mode:'blur'}]),2));
 test('no raw text in OCR result',()=>{const r=regionsFromLines([{words:[{text:'alex@example.com',bbox:{x0:0,y0:0,x1:100,y1:20}}]}],200,100);assert.equal(r[0].type,'email');assert.equal(JSON.stringify(r).includes('alex@example.com'),false)});
+
+test('OCR API label common I-to-pipe confusion',()=>assert.deepEqual(types('AP| key: DEMO_NOT_A_REAL_KEY_123456'),['token']));
